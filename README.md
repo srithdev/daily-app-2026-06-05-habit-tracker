@@ -8,7 +8,7 @@ This app is published with GitHub Pages.
 
 Live demo:
 
-https://USERNAME.github.io/daily-app-2026-06-05-habit-tracker/
+https://srithdev.github.io/daily-app-2026-06-05-habit-tracker/
 
 ## Features
 
@@ -38,7 +38,7 @@ https://USERNAME.github.io/daily-app-2026-06-05-habit-tracker/
 Clone the project:
 
 ```bash
-git clone https://github.com/USERNAME/daily-app-2026-06-05-habit-tracker.git
+git clone https://github.com/srithdev/daily-app-2026-06-05-habit-tracker.git
 cd daily-app-2026-06-05-habit-tracker
 ```
 
