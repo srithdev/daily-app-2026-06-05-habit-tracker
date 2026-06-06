@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Habit Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily Habit Tracker</h1>
+      <p class="subtitle">Build your streaks, one day at a time</p>
+    </header>
+
+    <div class="date-nav">
+      <button id="prevDay" aria-label="Previous day">&larr;</button>
+      <span id="currentDate"></span>
+      <button id="nextDay" aria-label="Next day">&rarr;</button>
+    </div>
+
+    <div class="add-habit">
+      <form id="addForm">
+        <input type="text" id="habitInput" placeholder="Add a new habit..." required>
+        <button type="submit">Add</button>
+      </form>
+    </div>
+
+    <main id="habitList">
+      <p class="empty-state">No habits yet. Add one above to get started!</p>
+    </main>
+
+    <footer>
+      <button id="resetToday" class="btn-secondary">Clear Today</button>
+      <button id="resetAll" class="btn-danger">Reset All Data</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
